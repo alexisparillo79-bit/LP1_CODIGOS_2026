@@ -21,19 +21,9 @@ Este repositorio contiene los programas, prácticas y ejercicios desarrollados d
 - Aplicar variables, tipos de datos, operadores y estructuras de control.
 - Desarrollar funciones y modularizar el código.
 - Trabajar con arreglos, cadenas y punteros.
-- 
-## Requisitos
-
-- Compilador de C++ (g++ 9 o superior)
-- Editor de código (Visual Studio Code, Code::Blocks o similar)
-- Git (opcional)
 
 ## Autor
 
 **Gabriel Alexis Parillo Manzano**  
 Código: 256945  
 UNA Puno - FINESI
-
-## Licencia
-
-Uso académico. Proyecto desarrollado con fines educativos.
